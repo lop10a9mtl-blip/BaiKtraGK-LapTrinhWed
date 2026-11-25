@@ -40,7 +40,7 @@ public class StudentController {
 
     @GetMapping("/{id}")
     public Student getStudent(@PathVariable UUID id) {
-
+ 
 
         return studentService.getById(id);
     }
